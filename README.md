@@ -1,12 +1,14 @@
 # murphyhoucn's Repository Index
 
 > Auto-generated index of all repositories owned by **murphyhoucn**.
-> Last updated: **2026-12-10 12:23 UTC** &nbsp;|&nbsp; Total: **42** repositories
+> Last updated: **2026-12-11 13:03 UTC** &nbsp;|&nbsp; Total: **43** repositories
 
 ## Repository List
 
 | Repository | Topics / Tags | Last Updated |
 |:-----------|:--------------|:------------:|
+| [mllm-carina](https://github.com/murphyhoucn/mllm-carina) | - | 2026-12-11 |
+| [mllm-carina-aqua-ug](https://github.com/murphyhoucn/mllm-carina-aqua-ug) | - | 2026-12-11 |
 | [promptlet](https://github.com/murphyhoucn/promptlet) | - | 2026-11-24 |
 | [zotero-plugin](https://github.com/murphyhoucn/zotero-plugin) | `zotero` `zotero-plugin` | 2026-11-24 |
 | [repo-index](https://github.com/murphyhoucn/repo-index) | `actions` `index` | 2026-11-12 |
@@ -14,7 +16,6 @@
 | [qq-whisper](https://github.com/murphyhoucn/qq-whisper) | - | 2026-11-01 |
 | [omniisle](https://github.com/murphyhoucn/omniisle) | - | 2026-11-01 |
 | [murphyhoucn](https://github.com/murphyhoucn/murphyhoucn) | `actions` `profile` | 2026-11-01 |
-| [mllm-carina](https://github.com/murphyhoucn/mllm-carina) | - | 2026-11-01 |
 | [ticktock-timelapse](https://github.com/murphyhoucn/ticktock-timelapse) | `timelapse` | 2026-10-04 |
 | [npu-server-monitor](https://github.com/murphyhoucn/npu-server-monitor) | - | 2026-04-19 |
 | [blog](https://github.com/murphyhoucn/blog) | `site` | 2026-04-15 |
